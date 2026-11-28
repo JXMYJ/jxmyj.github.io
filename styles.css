@@ -55,6 +55,7 @@ h1 .period { color: var(--rust); }
 .postcard-wrap::before { content: ""; position: absolute; z-index: -1; inset: 11px -6px -10px 7px; background: #e9e2d1 url("assets/grain.png"); border: 1px solid #d2c9b5; transform: rotate(-3deg); }
 .postcard { position: relative; background: #fffcf4 url("assets/grain.png"); padding: 11px 11px 0; border: 1px solid #d4d0c4; box-shadow: 1px 5px 11px #433c2d21; transform: rotate(3deg); }
 .postcard::before { content: ""; position: absolute; z-index: 2; width: 90px; height: 26px; top: -13px; left: calc(50% - 45px); transform: rotate(-6deg); background: repeating-linear-gradient(91deg,#fff2 0 1px,transparent 1px 3px), #dcccabbd; clip-path: polygon(1% 0,100% 1%,98% 14%,100% 22%,97% 35%,100% 45%,98% 56%,100% 72%,97% 84%,99% 100%,0 97%,2% 84%,0 72%,3% 55%,0 46%,2% 32%,0 23%); }
+.campus-link { display: block; }
 .campus { display: block; width: 100%; height: auto; aspect-ratio: 1.5; object-fit: cover; object-position: 50% 41%; filter: saturate(.72) sepia(.18) contrast(.96); }
 .postcard figcaption { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 3px 10px; font: italic 19px/1.2 var(--serif); }
 .photo-code { color: var(--muted); font-size: 9px; letter-spacing: .15em; }
@@ -91,11 +92,6 @@ h2 { font: 400 clamp(38px, 4vw, 54px)/1.1 var(--serif); letter-spacing: -.035em;
 .stage { color: var(--muted); font-size: 10px; }
 footer { border-top: 1px solid var(--line); padding: 20px 0 28px; color: var(--muted); font-size: 12px; }
 .foot-row { display: flex; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
-.foot-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 19px; }
-footer details { max-width: 43em; }
-footer summary { text-decoration: underline; text-underline-offset: 3px; }
-footer details p { margin-top: 6px; }
-footer details a { text-decoration: underline; }
 :lang(zh-CN) h2, :lang(zh-CN) .school h3 { letter-spacing: 0; font-weight: 500; }
 html[lang="zh-CN"] h2 { font-size: clamp(30px, 3vw, 41px); }
 html[lang="zh-CN"] .school h3 { font-size: clamp(22px, 2vw, 29px); }
