@@ -22,6 +22,9 @@ async function copyTextFrom(source) {
 }
 
 const copyStatus = document.getElementById("copy-status");
+const messages = document.documentElement.lang === "en"
+  ? { done: "Copied", manual: "Copy manually", success: "Copied to clipboard.", fallback: "Text selected. Please copy it manually." }
+  : { done: "已复制", manual: "请手动复制", success: "已复制到剪贴板。", fallback: "内容已选中，请手动复制。" };
 for (const button of document.querySelectorAll("[data-copy-from]")) {
   const source = document.getElementById(button.dataset.copyFrom);
   const label = button.textContent;
@@ -30,8 +33,8 @@ for (const button of document.querySelectorAll("[data-copy-from]")) {
   button.addEventListener("click", async () => {
     copyStatus.textContent = "";
     const copied = await copyTextFrom(source);
-    button.textContent = copied ? "已复制" : "请手动复制";
-    copyStatus.textContent = copied ? "已复制到剪贴板。" : "内容已选中，请手动复制。";
+    button.textContent = copied ? messages.done : messages.manual;
+    copyStatus.textContent = copied ? messages.success : messages.fallback;
     clearTimeout(resetTimer);
     resetTimer = setTimeout(() => { button.textContent = label; }, 2000);
   });

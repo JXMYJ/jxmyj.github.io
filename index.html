@@ -4,8 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f6ef">
-  <meta name="description" content="Yijie Ma is a PhD student in Computer Science and Technology at Shanghai Jiao Tong University working on computer-use agents.">
-  <title>Yijie Ma · Academic Homepage</title>
+  <title>Yijie Ma (马逸杰) · Academic Homepage</title>
+  <meta name="description" content="Yijie Ma studies computer-use agents with Chaoyue Niu at the Institute of Advanced Network, Shanghai Jiao Tong University, as a PhD student in Computer Science and Technology.">
+  <meta property="og:title" content="Yijie Ma (马逸杰) · Academic Homepage">
+  <meta property="og:description" content="Yijie Ma studies computer-use agents with Chaoyue Niu at the Institute of Advanced Network, Shanghai Jiao Tong University, as a PhD student in Computer Science and Technology.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://jxmyj.github.io/">
+  <meta property="og:image" content="https://jxmyj.github.io/assets/xuhui-library.webp">
+  <meta property="og:image:alt" content="The red-brick façade of the old library on SJTU’s Xuhui campus">
   <link rel="canonical" href="https://jxmyj.github.io/">
   <link rel="alternate" hreflang="en" href="https://jxmyj.github.io/">
   <link rel="alternate" hreflang="zh-CN" href="https://jxmyj.github.io/zh.html">
@@ -13,6 +19,7 @@
   <link rel="preload" href="assets/fonts/instrument-serif.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script defer src="language.js"></script>
+  <script defer src="copy.js"></script>
 </head>
 <body id="top">
   <a class="skip" href="#about">Skip to content</a>
@@ -21,6 +28,7 @@
     <nav aria-label="Main navigation">
       <div class="nav-links">
         <a class="about-nav" href="#about">About</a>
+        <a href="#news">News</a>
         <a href="#publications">Publications</a>
         <a href="#education">Education</a>
       </div>
@@ -31,46 +39,64 @@
     <section class="hero" id="about" aria-labelledby="name">
       <div>
         <p class="eyebrow">PhD student · Shanghai, China</p>
-        <h1 id="name" lang="en">Yijie <em>Ma</em><span class="period">.</span></h1>
-        <p class="intro">I’m a PhD student in Computer Science and Technology at <strong>Shanghai Jiao Tong University</strong>. I work on computer-use agents.</p>
+        <h1 id="name" class="bilingual-name"><span>Yijie <em>Ma</em><span class="period" aria-hidden="true">.</span></span> <span class="chinese-name" lang="zh-CN">马逸杰</span></h1>
+        <p class="intro">I’m a PhD student in Computer Science and Technology at <strong>Shanghai Jiao Tong University</strong>. I study computer-use agents at the <a href="https://www.cs.sjtu.edu.cn/en/yjjg/808.html">Institute of Advanced Network</a>, where <a href="https://www.cs.sjtu.edu.cn/en/jiaoshiml/niuchaoyue.html">Chaoyue Niu</a> is my advisor.</p>
         <div class="actions">
           <a class="primary" href="#publications">View publication <span class="arrow" aria-hidden="true">↓</span></a>
           <a class="github" href="https://github.com/JXMYJ">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="contact-link" href="mailto:1348227434@sjtu.edu.cn" aria-label="Email Yijie Ma">Email</a>
         </div>
       </div>
       <div class="postcard-wrap">
         <figure class="postcard">
-          <a class="campus-link" href="https://commons.wikimedia.org/wiki/File:Old_Library,_SJTU_Xuhui.JPG"><img class="campus" width="1300" height="975" src="assets/xuhui-library.webp" alt="View the original photograph of the old library on SJTU’s Xuhui campus"></a>
-          <figcaption><span>Old Library, Xuhui Campus</span><span class="photo-code" aria-hidden="true">SJTU</span></figcaption>
+          <img class="campus" width="1300" height="975" src="assets/xuhui-library.webp" alt="The red-brick façade of the old library on SJTU’s Xuhui campus">
+          <figcaption class="campus-caption">
+            <span>Old Library, Xuhui Campus · <span class="photo-code">SJTU</span></span>
+            <a class="photo-credit" href="assets/xuhui-library-license.txt" aria-label="Photo credit and license: Ericmetro, CC BY-SA 3.0">© Ericmetro</a>
+          </figcaption>
         </figure>
         <img class="postmark" src="assets/shanghai-postmark.png" alt="" width="420" height="248">
       </div>
     </section>
+    <section class="section" id="news" aria-labelledby="news-title">
+      <div class="section-head"><h2 id="news-title">News</h2></div>
+      <ul class="news-list" role="list">
+        <li><time datetime="2026-09">2026.09</time><p><strong>NeurIPS 2026</strong> accepted our paper <a href="#publications"><cite>Reflection with Action-Induced Visual Differences for Desktop GUI Agents</cite></a>.</p></li>
+        <li><time datetime="2026-09">2026.09</time><p>I started my PhD in Computer Science and Technology at <strong>Shanghai Jiao Tong University</strong>.</p></li>
+        <li><time datetime="2026-08">2026.08</time><p>We posted the preprint on arXiv (<a href="https://arxiv.org/abs/2608.24015">arXiv:2608.24015</a>).</p></li>
+      </ul>
+    </section>
     <section class="section" id="publications" aria-labelledby="pub-title">
-      <div class="section-head"><h2 id="pub-title">Publications</h2><span class="year">2026</span></div>
-      <article class="paper">
-        <img class="paper-art" src="assets/efr-illustration.webp" width="680" height="528" alt="Illustration of overlapping desktop windows with a changed checkbox marked">
-        <div class="paper-body">
-          <p class="venue">NeurIPS 2026 · Poster</p>
-          <h3 lang="en"><a href="https://neurips.cc/virtual/2026/loc/sydney/poster/154491">Reflection with Action-Induced Visual Differences for Desktop GUI Agents</a></h3>
-          <p class="authors" lang="en"><strong>Yijie Ma</strong>, Chaoyue Niu, Fan Wu, Guihai Chen</p>
-          <p class="summary">Evidence-First Reflection compares the screen before and after an action, isolates the relevant changes, and uses them to check whether the action succeeded.</p>
-          <div class="links">
-            <a href="https://neurips.cc/virtual/2026/loc/sydney/poster/154491">Conference <span class="arrow" aria-hidden="true">↗</span></a>
-            <a href="https://arxiv.org/abs/2608.24015">arXiv <span class="arrow" aria-hidden="true">↗</span></a>
-            <a href="https://github.com/JXMYJ/EFR">Code <span class="arrow" aria-hidden="true">↗</span></a>
-            <details><summary>Cite <span class="caret" aria-hidden="true">⌄</span></summary>
-              <pre class="bib"><code>@inproceedings{ma2026reflection,
+      <div class="section-head"><h2 id="pub-title">Publications</h2></div>
+      <section aria-labelledby="pub-year-2026">
+        <h3 class="year publication-year" id="pub-year-2026">2026</h3>
+        <article class="paper">
+          <img class="paper-art" src="assets/efr-illustration.webp" width="680" height="528" alt="Illustration of overlapping desktop windows with a changed checkbox marked">
+          <div class="paper-body">
+            <p class="venue">NeurIPS 2026 · Poster</p>
+            <h4><a href="https://neurips.cc/virtual/2026/loc/sydney/poster/154491">Reflection with Action-Induced Visual Differences for Desktop GUI Agents</a></h4>
+            <p class="authors"><strong>Yijie Ma</strong>, Chaoyue Niu, Fan Wu, Guihai Chen</p>
+            <p class="summary">Evidence-First Reflection compares the screen before and after an action, isolates the relevant changes, and uses them to check whether the action succeeded.</p>
+            <div class="links">
+              <a href="https://neurips.cc/virtual/2026/loc/sydney/poster/154491">Conference <span class="arrow" aria-hidden="true">↗</span></a>
+              <a href="https://arxiv.org/abs/2608.24015">arXiv <span class="arrow" aria-hidden="true">↗</span></a>
+              <a href="https://github.com/JXMYJ/EFR">Code <span class="arrow" aria-hidden="true">↗</span></a>
+              <details><summary>Cite <span class="caret" aria-hidden="true">⌄</span></summary>
+                <div class="citation-block" role="group" aria-label="BibTeX citation">
+                  <button class="copy-button" type="button" data-copy-from="bib-efr" hidden>Copy</button>
+                  <pre class="bib"><code id="bib-efr">@inproceedings{ma2026reflection,
   title = {Reflection with Action-Induced Visual Differences for Desktop {GUI} Agents},
   author = {Ma, Yijie and Niu, Chaoyue and Wu, Fan and Chen, Guihai},
   booktitle = {Advances in Neural Information Processing Systems},
   year = {2026},
   url = {https://neurips.cc/virtual/2026/loc/sydney/poster/154491}
 }</code></pre>
-            </details>
+                </div>
+              </details>
+            </div>
           </div>
-        </div>
-      </article>
+        </article>
+      </section>
     </section>
     <section class="section education" id="education" aria-labelledby="edu-title">
       <div class="section-head"><h2 id="edu-title">Education</h2></div>
@@ -81,7 +107,7 @@
       </div>
       <div class="school">
         <div class="date">2022 — 2026</div>
-        <div><h3>Beijing University of Posts and Telecommunications</h3><p>Undergraduate studies</p></div>
+        <div><h3>Beijing University of Posts and Telecommunications</h3><p>Undergraduate studies in Internet of Things Engineering</p></div>
         <span class="stage">Beijing, China</span>
       </div>
     </section>
@@ -89,8 +115,13 @@
   <footer class="shell">
     <div class="foot-row">
       <p>© 2026 Yijie Ma</p>
+      <div class="footer-contact">
+        <a id="contact-email" href="mailto:1348227434@sjtu.edu.cn">1348227434@sjtu.edu.cn</a>
+        <button class="copy-button" type="button" data-copy-from="contact-email" hidden>Copy email</button>
+      </div>
       <a href="#top">Back to top <span class="arrow" aria-hidden="true">↑</span></a>
     </div>
   </footer>
+  <span class="visually-hidden" id="copy-status" role="status"></span>
 </body>
 </html>

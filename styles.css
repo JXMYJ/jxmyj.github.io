@@ -31,6 +31,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .topbar nav, .nav-links { display: flex; align-items: center; }
 .topbar nav { gap: 28px; }
 .nav-links { gap: 30px; }
+.nav-links a { white-space: nowrap; }
 .nav-links a, .lang { font-size: 14px; font-weight: 550; }
 .nav-links a:hover, .github:hover, footer a:hover { color: var(--rust); }
 .lang { border-left: 1px solid var(--line); padding: 3px 0 3px 26px; color: var(--muted); }
@@ -55,7 +56,6 @@ h1 .period { color: var(--rust); }
 .postcard-wrap::before { content: ""; position: absolute; z-index: -1; inset: 11px -6px -10px 7px; background: #e9e2d1 url("assets/grain.png"); border: 1px solid #d2c9b5; transform: rotate(-3deg); }
 .postcard { position: relative; background: #fffcf4 url("assets/grain.png"); padding: 11px 11px 0; border: 1px solid #d4d0c4; box-shadow: 1px 5px 11px #433c2d21; transform: rotate(3deg); }
 .postcard::before { content: ""; position: absolute; z-index: 2; width: 90px; height: 26px; top: -13px; left: calc(50% - 45px); transform: rotate(-6deg); background: repeating-linear-gradient(91deg,#fff2 0 1px,transparent 1px 3px), #dcccabbd; clip-path: polygon(1% 0,100% 1%,98% 14%,100% 22%,97% 35%,100% 45%,98% 56%,100% 72%,97% 84%,99% 100%,0 97%,2% 84%,0 72%,3% 55%,0 46%,2% 32%,0 23%); }
-.campus-link { display: block; }
 .campus { display: block; width: 100%; height: auto; aspect-ratio: 1.5; object-fit: cover; object-position: 50% 41%; filter: saturate(.72) sepia(.18) contrast(.96); }
 .postcard figcaption { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 3px 10px; font: italic 19px/1.2 var(--serif); }
 .photo-code { color: var(--muted); font-size: 9px; letter-spacing: .15em; }
@@ -97,7 +97,6 @@ html[lang="zh-CN"] h2 { font-size: clamp(30px, 3vw, 41px); }
 html[lang="zh-CN"] .school h3 { font-size: clamp(22px, 2vw, 29px); }
 html[lang="zh-CN"] .intro { line-height: 1.85; }
 html[lang="zh-CN"] .postcard figcaption { font: 15px/1.6 var(--serif); }
-html[lang="zh-CN"] .nav-links a { white-space: nowrap; }
 
 .bilingual-name { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px clamp(12px, 2vw, 26px); }
 .bilingual-name > span { white-space: nowrap; }
@@ -160,8 +159,8 @@ html[lang="zh-CN"] .nav-links a { white-space: nowrap; }
   .lang { padding-left: 8px; }
 }
 @media (max-width: 400px) {
-  html[lang="zh-CN"] .topbar { flex-wrap: wrap; gap: 6px 8px; padding-block: 12px; }
-  html[lang="zh-CN"] .topbar nav, html[lang="zh-CN"] .nav-links { gap: 8px; }
-  html[lang="zh-CN"] .lang { padding-left: 7px; }
+  .topbar { flex-wrap: wrap; gap: 6px 8px; padding-block: 12px; }
+  .topbar nav, .nav-links { gap: 8px; }
+  .lang { padding-left: 7px; }
 }
 @media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto; } }
